@@ -53,5 +53,5 @@ python dosya_adi.py
 42 Discovery Piscine sürecine ait sertifika:
 
 <p align="left">
-  <img src="images/she_starts_here.jpg" alt="Sertifika" width="500">
+  <img src="she_starts_here.jpg" alt="Sertifika" width="500">
 </p>
