@@ -31,17 +31,22 @@ Repo içerisinde; terminal kullanımı, değişkenler, koşullar, döngüler, di
 Dosyaları çalıştırmak için terminal üzerinden ilgili klasöre girip aşağıdaki komutu kullanabilirsiniz:
 
 ```bash
-./dosya_adi.py```
+./dosya_adi.py
+```
 
 module2'den itibaren ./dosya_adi.py kullanılmadan önce her dosya için tek seferlik şu kod çalıştırılmalıdır:
-```chmod +x dosya_adi.py```
+```
+chmod +x dosya_adi.py
+```
 
 ## Not
 
 Bu egzersizler bash/Linux mantığına göre hazırlanmıştır.
 Windows için şu kodun kullanılması yeterlidir:
 
-```python dosya_adi.py```
+```
+python dosya_adi.py
+```
 
 ## Sertifika
 
