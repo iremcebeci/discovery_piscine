@@ -1,6 +1,6 @@
-# 42 Discovery Piscine - Python
+# 42 İstanbul She Starts Here Discovery Piscine - Python
 
-Bu repo, 42 Discovery Piscine sürecinde tamamladığım Python modülleri ve egzersizlerini içermektedir.
+Bu repo, 42 İstanbul bünyesinde kadınlar günü için yapılan She Starts Here Discovery Piscine sürecinde tamamladığım Python modülleri ve egzersizlerini içermektedir.
 
 ## İçerik
 
@@ -50,4 +50,8 @@ python dosya_adi.py
 
 ## Sertifika
 
-![Sertifika](she_starts_here.jpg)
+42 Discovery Piscine sürecine ait sertifika:
+
+<p align="left">
+  <img src="images/she_starts_here.jpg" alt="Sertifika" width="500">
+</p>
