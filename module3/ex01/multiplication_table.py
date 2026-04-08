@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+
+number = int(input("Enter a number\n"))
+
+i = 0
+while i <= 9:
+    print(str(i) + " x " + str(number) + " = " + str(i * number))
+    i += 1

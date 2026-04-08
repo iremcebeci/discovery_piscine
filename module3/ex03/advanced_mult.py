@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+
+table = 0
+
+while table <= 10:
+    print("Table of " + str(table) + ":", end=" ")
+
+    i = 0
+    while i <= 10:
+        print(str(table * i), end="")
+        if i < 10:
+            print(" ", end="")
+        i += 1
+
+    print()
+    table += 1
